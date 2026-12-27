@@ -251,7 +251,7 @@
 
       <div class="row">
         <a class="btn primary" href="index.html">← Back to Home</a>
-        <a class="btn" href="https://github.com/louis-0hrs/HyperRAW/releases/download/v2026.11.0/HyperRAW_2026_User_Guide_EN.pdf">Download Windows User Guide (PDF)</a>
+        <a class="btn" href="https://github.com/louis-0hrs/HyperRAW/releases/download/v2026.12.1961/HyperRAW_2026_User_Guide_EN.pdf">Download Windows User Guide (PDF)</a>
         <a class="btn" href="mailto:HyperRAW.app@gmail.com">Contact: HyperRAW.app@gmail.com</a>
         <span class="hint">This page uses no analytics or tracking scripts.</span>
       </div>
@@ -296,7 +296,7 @@
         <details class="faq">
           <summary>Which operating systems are supported?</summary>
           <div class="faq-content">
-            HyperRAW is available for Windows 10/11 x64 and Apple silicon Macs (arm64) running macOS 13 or later.
+            HyperRAW is available for Windows 10/11 x64 and Apple silicon Macs (arm64) running macOS 13.4 or later.
             Intel Macs are not supported by the current Mac release. Linux is planned.
             <a href="index.html#downloads">Choose your download</a>.
             See the setup guides for <a href="braw-converter-windows.html">Windows BRAW conversion</a> and <a href="braw-converter-mac.html">Mac BRAW conversion</a>.
@@ -355,7 +355,7 @@
         <details class="faq">
           <summary>Does HyperRAW use hardware encoders?</summary>
           <div class="faq-content">
-            Where applicable, HyperRAW can use system-available encoders. Availability depends on your OS, driver stack, and installed components.
+            AVC/H.264 and HEVC/H.265 encoding uses available NVENC, AMF, QSV or Media Foundation interfaces on Windows, and VideoToolbox on macOS. The bundled LGPL FFmpeg builds contain AVC/HEVC decoders but no dedicated bundled software AVC/HEVC encoder (no libx264, libx265, OpenH264 or Kvazaar). Media Foundation may use a system-provided software implementation. Other formats can have separate software encoders where supported. Availability depends on your OS, driver stack and installed components.
           </div>
         </details>
 

@@ -15,10 +15,15 @@ Distribution and licensing are handled externally.
 
 ## Downloads
 
-- [Windows x64 — 2026.11.0 installer](https://github.com/louis-0hrs/HyperRAW/releases/download/v2026.11.0/HyperRAW_2026_Setup_2026.11.0_Winx64.exe)
-- [macOS 13+ / Apple silicon — 2026.11.2 DMG](https://github.com/louis-0hrs/HyperRAW/releases/download/v2026.11.2/HyperRAW-2026.11.2-macOS-arm64.dmg)
+- [Windows x64 — 2026.12.1961 installer](https://github.com/louis-0hrs/HyperRAW/releases/download/v2026.12.1961/HyperRAW_2026_Setup_2026.12.1961_x64.exe)
+- [macOS 13.4+ / Apple silicon — 2026.12.1916 DMG](https://github.com/louis-0hrs/HyperRAW/releases/download/v2026.12.1916/HyperRAW-2026.12.1916-macOS-arm64.dmg)
 
-Both packages include the GUI and CLI. The Mac build is unsigned and not notarized.
+Both packages include the GUI, CLI, and HyperRAW Player.
+
+- Windows guides: [English](https://github.com/louis-0hrs/HyperRAW/releases/download/v2026.12.1961/HyperRAW_2026_User_Guide_EN.pdf) · [Deutsch](https://github.com/louis-0hrs/HyperRAW/releases/download/v2026.12.1961/HyperRAW_2026_User_Guide_DE.pdf)
+- macOS guides: [English](https://github.com/louis-0hrs/HyperRAW/releases/download/v2026.12.1916/HyperRAW_2026_User_Guide_EN.pdf) · [Deutsch](https://github.com/louis-0hrs/HyperRAW/releases/download/v2026.12.1916/HyperRAW_2026_User_Guide_DE.pdf)
+
+The Mac build is ad-hoc signed and not notarized.
 
 ## Third-Party Components
 
